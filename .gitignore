@@ -1,0 +1,4 @@
+database/
+*.db
+*.sqlite
+node_modules/
